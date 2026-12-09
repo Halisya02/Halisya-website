@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favourite Movies | NHI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="sticky-header">
+    <div class="top-bar">
+        <div class="top-clock">
+            <span class="live-dot" aria-hidden="true"></span>
+            <div class="date-display">
+                <span id="day"></span>,
+                <span id="date"></span>
+            </div>
+            <span class="separator" aria-hidden="true"></span>
+            <h3 id="clock">--:--:--</h3>
+        </div>
+
+        <div class="accessibility-controls">
+            <div class="zoom-controls" aria-label="Text size controls">
+                <button type="button" onclick="setZoom(90)">A−</button>
+                <button type="button" onclick="setZoom(100)">A</button>
+                <button type="button" onclick="setZoom(110)">A+</button>
+            </div>
+            <button type="button" class="contrast-btn" onclick="toggleContrast()">◐ Contrast</button>
+        </div>
+    </div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            𐙚⋆.˚ NHI
+            <span><small>PERSONAL PORTFOLIO</small></span>
+        </a>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="experience.html" class="nav-link">Experience</a>
+            <a href="family.html" class="nav-link">Family</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+</div>
+
+
+<!-- MAIN CONTENT -->
+<main id="home" class="subpage movies-page">
+
+    <section class="subpage-heading">
+        <p>CHAPTER 02</p>
+        <h1>MY FAVOURITE MOVIES</h1>
+        <p>A collection of movies that I enjoy watching.</p>
+    </section>
+
+    <!-- HORROR -->
+    <!-- MOVIES SECTION -->
+<section class="media-category">
+
+    <h2>Horror Movies</h2>
+
+    <div class="movie-video-grid">
+
+        <div class="movie-video-card">
+            <a href="https://www.youtube.com/watch?v=ATi3GdospAo"
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://i.ytimg.com/vi/ATi3GdospAo/hqdefault.jpg"
+                     alt="Horror Movie 01">
+            </a>
+            <h3>THE CHILD REMAIN</h3>
+        </div>
+
+        <div class="movie-video-card">
+            <a href="https://www.youtube.com/watch?v=pGDFZtEUfEA"
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://i.ytimg.com/vi/pGDFZtEUfEA/hqdefault.jpg"
+                     alt="Horror Movie 02">
+            </a>
+            <h3>LOOK AWAY</h3>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ACTION MOVIES -->
+<section class="media-category">
+
+    <h2>Action Movies</h2>
+
+    <div class="movie-video-grid">
+
+        <div class="movie-video-card">
+            <a href="https://www.youtube.com/watch?v=lyOB2anoXfA&t=1569s"
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://i.ytimg.com/vi/lyOB2anoXfA/hqdefault.jpg"
+                     alt="Action Movie 01">
+            </a>
+            <h3>BAD GUYS ALWAYS DIE</h3>
+        </div>
+
+        <div class="movie-video-card">
+            <a href="https://www.youtube.com/watch?v=wwqcuiyeckk"
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://i.ytimg.com/vi/wwqcuiyeckk/hqdefault.jpg"
+                     alt="Action Movie 02">
+            </a>
+            <h3>BLIND WAR</h3>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ROMANTIC MOVIES -->
+<section class="media-category">
+
+    <h2>Romantic Movies</h2>
+
+    <div class="movie-video-grid">
+
+        <div class="movie-video-card">
+            <a href="https://www.youtube.com/watch?v=3H_ZL2sMyuk"
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://i.ytimg.com/vi/3H_ZL2sMyuk/hqdefault.jpg"
+                     alt="Romantic Movie 01">
+            </a>
+            <h3>WARNA CINTA IMPIAN</h3>
+        </div>
+
+        <div class="movie-video-card">
+            <a href="https://www.youtube.com/watch?v=2XhJb80jt_E"
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://i.ytimg.com/vi/2XhJb80jt_E/hqdefault.jpg"
+                     alt="Romantic Movie 02">
+            </a>
+            <h3>MANISNYA CINTA DI CAPPADOCIA</h3>
+        </div>
+
+    </div>
+
+</section>
+
+    <div class="back-about">
+        <a href="about.html">← BACK TO ABOUT ME</a>
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-left">
+            <h2 class="footer-name">NHI</h2>
+            <p class="footer-tagline">A little story, a bigger journey.</p>
+        </div>
+
+        <div class="footer-right">
+            <h4 class="footer-heading">EXPLORE</h4>
+            <div class="footer-nav">
+                <a href="../index.html">HOME</a>
+                <a href="about.html">ABOUT ME</a>
+                <a href="education.html">EDUCATION</a>
+                <a href="experience.html">EXPERIENCE</a>
+                <a href="family.html">FAMILY</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+    <div class="footer-bottom">
+        <p>© 2026 Halisya Irdina. All Rights Reserved.</p>
+        <p>Created &amp; Designed by
+            <span>Noor Halisya Irdina Binti Hizar</span>
+        </p>
+    </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function showDateTime() {
+    const clock = document.getElementById("clock");
+
+    if (clock) {
+        clock.textContent = new Date().toLocaleTimeString("en-MY", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit"
+        });
+    }
+}
+
+function showDate() {
+    const today = new Date();
+    const day = document.getElementById("day");
+    const date = document.getElementById("date");
+
+    if (day) {
+        day.textContent = today.toLocaleDateString("en-GB", {
+            weekday: "short"
+        });
+    }
+
+    if (date) {
+        date.textContent = today.toLocaleDateString("en-GB", {
+            day: "2-digit",
+            month: "long",
+            year: "numeric"
+        });
+    }
+}
+
+function setZoom(size) {
+    document.documentElement.style.zoom = size + "%";
+}
+
+function toggleContrast() {
+    document.body.classList.toggle("high-contrast");
+}
+
+showDateTime();
+showDate();
+setInterval(showDateTime, 1000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Halisya</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home" class="gallery-page">
+
+
+<div class="sticky-header">
+
+    <!-- TOP BAR: CLOCK, DATE AND ACCESSIBILITY -->
+    <div class="top-bar">
+       <div class="top-clock">
+    <span class="live-dot" aria-hidden="true"></span>
+
+    <div class="date-display">
+        <span id="day"></span>,
+        <span id="date"></span>
+    </div>
+
+    <span class="separator" aria-hidden="true"></span>
+
+    <h3 id="clock">--:--:--</h3>
+</div>
+
+   <div class="accessibility-controls">
+            <div class="zoom-controls" aria-label="Text size controls">
+                <button type="button" onclick="setZoom(90)" aria-label="Decrease page size">A−</button>
+                <button type="button" onclick="setZoom(100)" aria-label="Reset page size">A</button>
+                <button type="button" onclick="setZoom(110)" aria-label="Increase page size">A+</button>
+            </div>
+            <button type="button" class="contrast-btn" onclick="toggleContrast()">
+                ◐ Contrast
+            </button>
+        </div>
+    </div>
+
+
+<!-- NAVIGATION BAR -->
+    <header class="header">
+        <a href="index.html" class="logo">
+           𐙚⋆.˚ NHI
+            <span><small>PERSONAL PORTFOLIO</small></span>
+        </a>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="experience.html" class="nav-link">Experience</a>
+            <a href="family.html" class="nav-link">Family</a>
+            <a href="gallery.html" class="nav-link active">Gallery</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+        </nav>
+    </header>
+ </div>
+
+    <!-- MOVING TEXT -->
+    <div class="ticker" aria-label="Welcome message">
+        <div class="ticker-content">
+            PRECIOUS MEMORIES .✦ ݁˖
+             BEAUTIFUL MOMENT .✦ ݁˖
+            UNFORGETTABLE .✦ ݁˖
+            HAPPIER .✦ ݁˖
+        </div>
+    </div>
+
+   <!-- MAIN TITLE -->
+<section class="about-heading">
+
+    <span class="chapter-label">CHAPTER 05</span>
+
+    <h1>MY GALLERY</h1>
+
+    <h2>Moments Worth Remembering</h2>
+
+    <p>
+        A little collection of people, places and memories
+        that will always have a special place in my heart.
+    </p>
+
+    <div class="heading-decoration">
+        ✦ ───────── ♡ ───────── ✦
+    </div>
+
+</section>
+
+
+<!-- POLAROID GALLERY -->
+<section class="polaroid-section">
+
+    <div class="gallery-heading">
+        <span class="gallery-label">MY PRECIOUS MEMORIES</span>
+        <h2>Captured Moments</h2>
+        <p>Little memories with the people who make my journey special.</p>
+    </div>
+
+
+    <!-- SECONDARY SCHOOL FRIENDS -->
+    <div class="polaroid-category">
+
+        <div class="category-heading">
+            <span>01</span>
+            <h3>Secondary School Friends</h3>
+            <p>Memories and friendships from my school days.</p>
+        </div>
+
+        <div class="polaroid-grid">
+
+            <div class="polaroid-card">
+                <img src="images/school1.jpeg" alt="School friends memory">
+                <p>The Girls ♡</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="images/school2.jpeg" alt="School friends together">
+                <p>Classmate Group Photo</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="images/school3.jpeg" alt="School memories">
+                <p>SPM era</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- UNIVERSITY FRIENDS -->
+    <div class="polaroid-category">
+
+        <div class="category-heading">
+            <span>02</span>
+            <h3>University Life</h3>
+            <p>New experiences, new friendships and beautiful memories.</p>
+        </div>
+
+        <div class="polaroid-grid">
+
+            <div class="polaroid-card">
+                <img src="images/friend.jpeg" alt="University friends">
+                <p>5C Group Photo</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="images/friend2.jpeg" alt="University activity">
+                <p>The five Baddies</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="images/friend3.jpeg" alt="University moments">
+                <p>Run Event</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Halisya -->
+    <div class="polaroid-category">
+
+        <div class="category-heading">
+            <span>03</span>
+            <h3>Moments</h3>
+           
+        </div>
+
+        <div class="polaroid-grid">
+
+            <div class="polaroid-card">
+                <img src="images/me.jpeg" alt="Family memory">
+                <p>Sporty Day</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="images/me2.jpeg" alt="Family together">
+                <p>Program Day</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="images/me3.jpeg" alt="Family gathering">
+                <p>KOR Dinner</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VIDEO MEMORY -->
+<section class="gallery-video-section">
+
+    <div class="gallery-video-content">
+
+        <span class="gallery-label">A MOMENT IN MOTION</span>
+
+        <h2>Glimpse of every moments</h2>
+
+        <p>
+            Some memories are too special to be captured
+            in photographs alone.
+        </p>
+
+        <div class="gallery-video-frame">
+
+            <video autoplay muted loop playsinline controls>
+                <source src="videos/moment.mp4"
+                        type="video/mp4">
+            </video>
+
+
+ <div class="gallery-video-frame">
+
+            <video autoplay muted loop playsinline controls>
+                <source src="videos/moment2.mp4"
+                        type="video/mp4">
+            </video>
+
+        </div>
+
+        <span class="video-caption">
+            ♡ LITTLE MOMENTS, LASTING MEMORIES ♡
+        </span>
+
+    </div>
+
+</section>
+
+     <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2 class="footer-name">NHI</h2>
+                <p class="footer-tagline">A little story, a bigger journey.</p>
+            </div>
+
+            <div class="footer-right">
+                <h4 class="footer-heading">EXPLORE</h4>
+                <div class="footer-nav">
+                    <a href="index.html">HOME</a>
+                    <a href="about.html">ABOUT ME</a>
+                    <a href="education.html">EDUCATION</a>
+                    <a href="experience.html">EXPERIENCE</a>
+                    <a href="family.html">FAMILY</a>
+                    <a href="gallery.html">GALLERY</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+        <div class="footer-bottom">
+            <p>© 2026 Halisya Irdina. All Rights Reserved.</p>
+            <p>Created &amp; Designed by
+                <span>Noor Halisya Irdina Binti Hizar</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // CLOCK
+        function showDateTime() {
+            const now = new Date();
+            const clock = document.getElementById("clock");
+
+            if (clock) {
+                clock.textContent = now.toLocaleTimeString("en-MY", {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit"
+                });
+            }
+        }
+
+        // DAY AND DATE
+        function showDate() {
+            const today = new Date();
+            const day = document.getElementById("day");
+            const date = document.getElementById("date");
+
+            if (day) {
+                day.textContent = today.toLocaleDateString("en-GB", {
+                    weekday: "short"
+                });
+            }
+
+            if (date) {
+                date.textContent = today.toLocaleDateString("en-GB", {
+                    day: "2-digit",
+                    month: "long",
+                    year: "numeric"
+                });
+            }
+        }
+
+        showDateTime();
+        showDate();
+        setInterval(showDateTime, 1000);
+
+        // PAGE ZOOM
+        function setZoom(size) {
+            document.documentElement.style.zoom = size + "%";
+        }
+
+        // HIGH CONTRAST
+        function toggleContrast() {
+            document.body.classList.toggle("high-contrast");
+        }
+
+
+ </script>
+</body>
+</html>
+

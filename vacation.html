@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Vacation | NHI</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="sticky-header">
+    <div class="top-bar">
+        <div class="top-clock">
+            <span class="live-dot" aria-hidden="true"></span>
+            <div class="date-display">
+                <span id="day"></span>,
+                <span id="date"></span>
+            </div>
+            <span class="separator" aria-hidden="true"></span>
+            <h3 id="clock">--:--:--</h3>
+        </div>
+
+        <div class="accessibility-controls">
+            <div class="zoom-controls" aria-label="Text size controls">
+                <button type="button" onclick="setZoom(90)">A−</button>
+                <button type="button" onclick="setZoom(100)">A</button>
+                <button type="button" onclick="setZoom(110)">A+</button>
+            </div>
+            <button type="button" class="contrast-btn" onclick="toggleContrast()">◐ Contrast</button>
+        </div>
+    </div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            𐙚⋆.˚ NHI
+            <span><small>PERSONAL PORTFOLIO</small></span>
+        </a>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="experience.html" class="nav-link">Experience</a>
+            <a href="family.html" class="nav-link">Family</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+</div>
+
+
+<!-- MAIN CONTENT -->
+<main id="home" class="subpage vacation-page">
+
+    <section class="subpage-heading">
+        <p>CHAPTER 03</p>
+        <h1>MY DREAM VACATION</h1>
+        <p>Places I dream of visiting and exploring someday.</p>
+    </section>
+
+    <!-- SOUTH KOREA -->
+    <section class="destination-section">
+        <h2>South Korea</h2>
+        <p>I would love to experience Korean culture, explore beautiful places and enjoy the food.</p>
+
+        <div class="destination-gallery">
+            <img src="images/korea1.jpg" alt="South Korea destination">
+            <img src="images/korea2.jpg" alt="South Korea scenery">
+        </div>
+    </section>
+
+    <!-- NEW YORK -->
+    <section class="destination-section">
+        <h2>New York</h2>
+        <p>New York is one of my dream destinations because of its amazing city views and lively atmosphere.</p>
+
+        <div class="destination-gallery">
+            <img src="images/newyork1.jpg" alt="New York city">
+            <img src="images/newyork2.jpg" alt="New York scenery">
+        </div>
+    </section>
+
+    <!-- DUBAI -->
+    <section class="destination-section">
+        <h2>Dubai</h2>
+        <p>I hope to visit Dubai to see its beautiful architecture, luxury attractions and unique experiences.</p>
+
+        <div class="destination-gallery">
+            <img src="images/dubai1.jpg" alt="Dubai architecture">
+            <img src="images/dubai2.jpg" alt="Dubai scenery">
+        </div>
+    </section>
+
+    <div class="back-about">
+        <a href="about.html">← BACK TO ABOUT ME</a>
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-left">
+            <h2 class="footer-name">NHI</h2>
+            <p class="footer-tagline">A little story, a bigger journey.</p>
+        </div>
+
+        <div class="footer-right">
+            <h4 class="footer-heading">EXPLORE</h4>
+            <div class="footer-nav">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT ME</a>
+                <a href="education.html">EDUCATION</a>
+                <a href="experience.html">EXPERIENCE</a>
+                <a href="family.html">FAMILY</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+    <div class="footer-bottom">
+        <p>© 2026 Halisya Irdina. All Rights Reserved.</p>
+        <p>Created &amp; Designed by
+            <span>Noor Halisya Irdina Binti Hizar</span>
+        </p>
+    </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function showDateTime() {
+    const clock = document.getElementById("clock");
+
+    if (clock) {
+        clock.textContent = new Date().toLocaleTimeString("en-MY", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit"
+        });
+    }
+}
+
+function showDate() {
+    const today = new Date();
+    const day = document.getElementById("day");
+    const date = document.getElementById("date");
+
+    if (day) {
+        day.textContent = today.toLocaleDateString("en-GB", {
+            weekday: "short"
+        });
+    }
+
+    if (date) {
+        date.textContent = today.toLocaleDateString("en-GB", {
+            day: "2-digit",
+            month: "long",
+            year: "numeric"
+        });
+    }
+}
+
+function setZoom(size) {
+    document.documentElement.style.zoom = size + "%";
+}
+
+function toggleContrast() {
+    document.body.classList.toggle("high-contrast");
+}
+
+showDateTime();
+showDate();
+setInterval(showDateTime, 1000);
+</script>
+
+</body>
+</html>

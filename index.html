@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halisya | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- CURTAIN OPENING -->
+<div class="curtain-overlay">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+</div>
+
+<div class="sticky-header">
+
+    <!-- TOP BAR: CLOCK, DATE AND ACCESSIBILITY -->
+    <div class="top-bar">
+       <div class="top-clock">
+    <span class="live-dot" aria-hidden="true"></span>
+
+    <div class="date-display">
+        <span id="day"></span>,
+        <span id="date"></span>
+    </div>
+
+    <span class="separator" aria-hidden="true"></span>
+
+    <h3 id="clock">--:--:--</h3>
+</div>
+
+   <div class="accessibility-controls">
+            <div class="zoom-controls" aria-label="Text size controls">
+                <button type="button" onclick="setZoom(90)" aria-label="Decrease page size">A−</button>
+                <button type="button" onclick="setZoom(100)" aria-label="Reset page size">A</button>
+                <button type="button" onclick="setZoom(110)" aria-label="Increase page size">A+</button>
+            </div>
+            <button type="button" class="contrast-btn" onclick="toggleContrast()">
+                ◐ Contrast
+            </button>
+        </div>
+    </div>
+
+
+<!-- NAVIGATION BAR -->
+    <header class="header">
+        <a href="index.html" class="logo">
+           𐙚⋆.˚ NHI
+            <span><small>PERSONAL PORTFOLIO</small></span>
+        </a>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="experience.html" class="nav-link">Experience</a>
+            <a href="family.html" class="nav-link">Family</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+       
+ </nav>
+    </header>
+ </div>
+
+    <!-- MOVING TEXT -->
+    <div class="ticker" aria-label="Welcome message">
+        <div class="ticker-content">
+            WELCOME TO MY WORLD .✦ ݁˖
+            A JOURNEY OF KNOWLEDGE .✦ ݁˖
+            GROWTH AND MEMORIES .✦ ݁˖
+            INFORMATION SCIENCE .✦ ݁˖
+        </div>
+    </div>
+  
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-label">WELCOME TO MY DIGITAL WORLD SPACE !</p>
+            <h1>HALISYA IRDINA</h1>
+            <p><i>"A SOUL FULL OF DREAMS, A MIND FULL OF POSSIBILITIES."</i></p>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro" id="introduction">
+        <div class="flip-container">
+            <input type="checkbox" id="flip1" class="flip-toggle">
+            <label for="flip1" class="flip-card">
+                <div class="flip-front">
+                    <h3>CLICK TO SEE ME</h3>
+                </div>
+                <div class="flip-back">
+                    <img src="images/h.jpeg" alt="Portrait of Halisya">
+                </div>
+            </label>
+        </div>
+
+        <div class="intro-text">
+            <p class="subtitle">A Glimpse Into My World</p>
+            <h2>Every Story Has A Beginning</h2>
+            <p>
+                Hello everyone! Welcome to my personal portfolio. This is Halisya Irdina             
+                and I'm the student of Diploma in Information Management.
+                This is a little space where I share
+                my background, education journey,
+                experiences, interests and memories.
+            </p>
+            <div class="welcome-signature">— Halisya Irdina</div>
+            <a href="about.html" class="button">
+                DISCOVER MORE ABOUT ME →
+            </a>
+        </div>
+    </section>
+
+
+<section class="spotify-section">
+    <div class="music-decoration music-note">♫</div>
+    <div class="music-decoration music-star">✧</div>
+
+    <div class="spotify-content">
+
+        <span class="music-label">✦ A LITTLE MUSIC FOR YOU ✦</span>
+
+        <h2>MY MUSIC CORNER</h2>
+
+        <p>
+            Music makes every little moment more meaningful.
+            Enjoy my favourite song while exploring my world.
+        </p>
+
+        <div class="spotify-card">
+
+            <div class="spotify-card-title">
+                <span>NOW PLAYING</span>
+                <span class="spotify-dot"></span>
+            </div>
+
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3di5hcvxxciiqwMH1jarhY?utm_source=generator&si=3fed7fec7df24441" width="100%" height="252" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+           </iframe>
+
+        </div>
+
+        <div class="music-footer">
+            ♡ LISTEN • RELAX • ENJOY ♡
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- PORTFOLIO CHAPTERS -->
+    <section id="discover" class="discover-section">
+        <h2>Discover My Life Chapters</h2>
+        <p class="discover-subtitle">
+            Explore the different chapters of my life journey.
+        </p>
+
+        <div class="carousel-container">
+            <button class="carousel-btn prev" type="button"
+                    onclick="moveSlide(-1)" aria-label="Previous chapter">
+                &#10094;
+            </button>
+
+            <div class="carousel">
+                <div class="chapter-card">
+                    <img src="images/profile.jpg" alt="My Biodata">
+                    <div class="card-info">
+                        <h3>01. About Me</h3>
+                        <p>Get to know my personality.</p>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <img src="images/uitm.jpg" alt="My Education">
+                    <div class="card-info">
+                        <h3>02. Education</h3>
+                        <p>Explore my academic journey.</p>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <img src="images/ksl.jpeg" alt="My Experience">
+                    <div class="card-info">
+                        <h3>03. Experience</h3>
+                        <p>Discover my experiences and skills.</p>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <img src="images/family.jpeg" alt="My Family">
+                    <div class="card-info">
+                        <h3>04. Family</h3>
+                        <p>A little story about my family.</p>
+                    </div>
+                </div>
+
+                <div class="chapter-card">
+                    <img src="images/team.jpeg" alt="The Gallery">
+                    <div class="card-info">
+                        <h3>05. Gallery</h3>
+                        <p>A collection of beautiful memories.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-btn next" type="button"
+                    onclick="moveSlide(1)" aria-label="Next chapter">
+                &#10095;
+            </button>
+        </div>
+
+        <div class="carousel-dots" aria-label="Choose a chapter"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2 class="footer-name">NHI</h2>
+                <p class="footer-tagline">A little story, a bigger journey.</p>
+            </div>
+
+            <div class="footer-right">
+                <h4 class="footer-heading">EXPLORE</h4>
+                <div class="footer-nav">
+                    <a href="index.html">HOME</a>
+                    <a href="about.html">ABOUT ME</a>
+                    <a href="education.html">EDUCATION</a>
+                    <a href="experience.html">EXPERIENCE</a>
+                    <a href="family.html">FAMILY</a>
+                    <a href="gallery.html">GALLERY</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+        <div class="footer-bottom">
+            <p>© 2026 Halisya Irdina. All Rights Reserved.</p>
+            <p>Created &amp; Designed by
+                <span>Noor Halisya Irdina Binti Hizar</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // CLOCK
+        function showDateTime() {
+            const now = new Date();
+            const clock = document.getElementById("clock");
+
+            if (clock) {
+                clock.textContent = now.toLocaleTimeString("en-MY", {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit"
+                });
+            }
+        }
+
+        // DAY AND DATE
+        function showDate() {
+            const today = new Date();
+            const day = document.getElementById("day");
+            const date = document.getElementById("date");
+
+            if (day) {
+                day.textContent = today.toLocaleDateString("en-GB", {
+                    weekday: "short"
+                });
+            }
+
+            if (date) {
+                date.textContent = today.toLocaleDateString("en-GB", {
+                    day: "2-digit",
+                    month: "long",
+                    year: "numeric"
+                });
+            }
+        }
+
+        showDateTime();
+        showDate();
+        setInterval(showDateTime, 1000);
+
+        // PAGE ZOOM
+        function setZoom(size) {
+            document.documentElement.style.zoom = size + "%";
+        }
+
+        // HIGH CONTRAST
+        function toggleContrast() {
+            document.body.classList.toggle("high-contrast");
+        }
+
+        // CHAPTER CAROUSEL
+        let currentSlide = 0;
+        const cards = document.querySelectorAll(".chapter-card");
+        const dotsContainer = document.querySelector(".carousel-dots");
+
+        function updateCarousel() {
+            const total = cards.length;
+            if (!total) return;
+
+            cards.forEach((card, index) => {
+                let position = (index - currentSlide + total) % total;
+
+                if (position > total / 2) {
+                    position -= total;
+                }
+
+                card.style.transform =
+                    `translateX(calc(-50% + ${position * 190}px)) ` +
+                    `rotateY(${position * -35}deg) ` +
+                    `scale(${position === 0 ? 1 : 0.8})`;
+
+                card.style.zIndex = 10 - Math.abs(position);
+                card.style.opacity = Math.abs(position) > 2 ? 0 : 1;
+                card.style.filter =
+                    position === 0 ? "brightness(1)" : "brightness(0.65)";
+            });
+
+            document.querySelectorAll(".carousel-dots span")
+                .forEach((dot, index) => {
+                    dot.classList.toggle("active", index === currentSlide);
+                });
+        }
+
+        function moveSlide(direction) {
+            if (!cards.length) return;
+            currentSlide =
+                (currentSlide + direction + cards.length) % cards.length;
+            updateCarousel();
+        }
+
+        if (dotsContainer) {
+            cards.forEach((card, index) => {
+                const dot = document.createElement("button");
+                dot.type = "button";
+                dot.className = "carousel-dot";
+                dot.setAttribute("aria-label", "Show chapter " + (index + 1));
+
+                dot.addEventListener("click", () => {
+                    currentSlide = index;
+                    updateCarousel();
+                });
+
+                dotsContainer.appendChild(dot);
+
+                card.addEventListener("click", () => {
+                    currentSlide = index;
+                    updateCarousel();
+                });
+            });
+        }
+
+        updateCarousel();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Family | Halisya</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home" class="family-page">
+
+
+<div class="sticky-header">
+
+    <!-- TOP BAR: CLOCK, DATE AND ACCESSIBILITY -->
+    <div class="top-bar">
+       <div class="top-clock">
+    <span class="live-dot" aria-hidden="true"></span>
+
+    <div class="date-display">
+        <span id="day"></span>,
+        <span id="date"></span>
+    </div>
+
+    <span class="separator" aria-hidden="true"></span>
+
+    <h3 id="clock">--:--:--</h3>
+</div>
+
+   <div class="accessibility-controls">
+            <div class="zoom-controls" aria-label="Text size controls">
+                <button type="button" onclick="setZoom(90)" aria-label="Decrease page size">A−</button>
+                <button type="button" onclick="setZoom(100)" aria-label="Reset page size">A</button>
+                <button type="button" onclick="setZoom(110)" aria-label="Increase page size">A+</button>
+            </div>
+            <button type="button" class="contrast-btn" onclick="toggleContrast()">
+                ◐ Contrast
+            </button>
+        </div>
+    </div>
+
+
+<!-- NAVIGATION BAR -->
+    <header class="header">
+        <a href="index.html" class="logo">
+           𐙚⋆.˚ NHI
+            <span><small>PERSONAL PORTFOLIO</small></span>
+        </a>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="experience.html" class="nav-link">Experience</a>
+            <a href="family.html" class="nav-link active">Family</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+
+        </nav>
+    </header>
+ </div>
+
+    <!-- MOVING TEXT -->
+    <div class="ticker" aria-label="Welcome message">
+        <div class="ticker-content">
+             HAPPY FAMILY .✦ ݁˖
+               HAVE EACH OTHER .✦ ݁˖
+             LOVEABLES .✦ ݁˖
+            MY NUMBER ONE.✦ ݁˖
+        </div>
+    </div>
+
+
+
+<!-- MAIN TITLE -->
+<section class="about-heading">
+
+    <span class="chapter-label">CHAPTER 04</span>
+
+    <h1>MY FAMILY</h1>
+
+    <h2>My Greatest Treasure</h2>
+
+    <p>
+        The people who fill my life with love,
+        happiness and endless support.
+    </p>
+
+    <div class="heading-decoration">
+        ✦ ───────── ♡ ───────── ✦
+    </div>
+
+</section>
+
+
+<!-- FAMILY INTRODUCTION -->
+<section class="family-introduction">
+
+    <div class="family-intro-text">
+        <span class="family-label">A LITTLE ABOUT MY FAMILY</span>
+
+        <h2>My Small World, My Everything</h2>
+
+        <p>
+            My family means everything to me. They are my source
+            of love, strength and happiness. I am grateful to have
+            my mummy and two younger siblings who make my life
+            more meaningful.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- MEET MY FAMILY -->
+<section class="family-members-section">
+
+    <div class="family-section-heading">
+        <span class="family-label">THE SPECIAL PEOPLE IN MY LIFE</span>
+        <h2>Meet My Family</h2>
+        <p>Three wonderful people who make my world complete.</p>
+    </div>
+
+    <div class="family-members-grid">
+
+        <!-- MUMMY -->
+        <div class="family-member-card">
+
+            <div class="family-member-image">
+                <img src="images/mummy.jpeg" alt="My Mummy">
+            </div>
+
+            <div class="family-member-info">
+                <span class="member-number">01</span>
+                <h3>My Mummy</h3>
+                <p class="member-role">Noor Halimaton Binti Hashim</p>
+
+                <p>
+                    My mummy is someone very special in my life.
+                    She gives me love, guidance and support.
+                    I am thankful for everything she has done for me. She's the strongest woman ever.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- FIRST YOUNGER SIBLING -->
+        <div class="family-member-card">
+
+            <div class="family-member-image">
+                <img src="images/hareez.jpeg" alt="My First Younger Sibling">
+            </div>
+
+            <div class="family-member-info">
+                <span class="member-number">02</span>
+                <h3>My First Younger Brother</h3>
+        <p class="member-role">Muhammad Hareez Fitri Binti Hizar</p>
+
+                <p>
+                    This is my first younger brother who brings joy and
+                    laughter into our family. He very stubborn sometimes yet I still love him.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- SECOND YOUNGER SIBLING -->
+        <div class="family-member-card">
+
+            <div class="family-member-image">
+                <img src="images/hazreel.jpeg" alt="My Second Younger Sibling">
+            </div>
+
+            <div class="family-member-info">
+                <span class="member-number">03</span>
+                <h3>My Second Younger Sibling</h3>
+                <p class="member-role">Muhammad Hazreel Mikhail Binti Hizar</p>
+
+                <p>
+                    My second younger sibling is another
+                    important part of my life. He always makes me happy. He was very special to me. Despite his disease, he is the strongest.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAMILY GALLERY -->
+<section class="family-gallery-section">
+
+    <div class="family-section-heading">
+        <span class="family-label">OUR PRECIOUS MOMENTS</span>
+        <h2>Family Memories</h2>
+        <p>A collection of moments that I will always treasure.</p>
+    </div>
+
+    <div class="family-gallery-grid">
+
+        <div class="family-gallery-item">
+            <img src="images/family1.jpeg" alt="Family photograph">
+            <p>Dinner Together</p>
+        </div>
+
+        <div class="family-gallery-item">
+            <img src="images/family2.jpeg" alt="Family gathering">
+            <p>Spendtimes Always</p>
+        </div>
+
+        <div class="family-gallery-item">
+            <img src="images/family3.jpeg" alt="Family celebration">
+            <p>Night hangout</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAMILY QUOTE -->
+<section class="family-quote-section">
+
+    <blockquote>
+        "Family is where life begins and love never ends."
+    </blockquote>
+
+    <p>♡ MY FAMILY, MY EVERYTHING ♡</p>
+
+</section>
+<!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2 class="footer-name">NHI</h2>
+                <p class="footer-tagline">A little story, a bigger journey.</p>
+            </div>
+
+            <div class="footer-right">
+                <h4 class="footer-heading">EXPLORE</h4>
+                <div class="footer-nav">
+                    <a href="index.html">HOME</a>
+                    <a href="about.html">ABOUT ME</a>
+                    <a href="education.html">EDUCATION</a>
+                    <a href="experience.html">EXPERIENCE</a>
+                    <a href="family.html">FAMILY</a>
+                    <a href="gallery.html">GALLERY</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+        <div class="footer-bottom">
+            <p>© 2026 Halisya Irdina. All Rights Reserved.</p>
+            <p>Created &amp; Designed by
+                <span>Noor Halisya Irdina Binti Hizar</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // CLOCK
+        function showDateTime() {
+            const now = new Date();
+            const clock = document.getElementById("clock");
+
+            if (clock) {
+                clock.textContent = now.toLocaleTimeString("en-MY", {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit"
+                });
+            }
+        }
+
+        // DAY AND DATE
+        function showDate() {
+            const today = new Date();
+            const day = document.getElementById("day");
+            const date = document.getElementById("date");
+
+            if (day) {
+                day.textContent = today.toLocaleDateString("en-GB", {
+                    weekday: "short"
+                });
+            }
+
+            if (date) {
+                date.textContent = today.toLocaleDateString("en-GB", {
+                    day: "2-digit",
+                    month: "long",
+                    year: "numeric"
+                });
+            }
+        }
+
+        showDateTime();
+        showDate();
+        setInterval(showDateTime, 1000);
+
+        // PAGE ZOOM
+        function setZoom(size) {
+            document.documentElement.style.zoom = size + "%";
+        }
+
+        // HIGH CONTRAST
+        function toggleContrast() {
+            document.body.classList.toggle("high-contrast");
+        }
+
+   </script>
+
+</body>
+</html>
